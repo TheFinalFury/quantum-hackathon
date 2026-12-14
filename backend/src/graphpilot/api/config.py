@@ -25,10 +25,10 @@ GATE5_MANIFEST_PATH = REPO_ROOT / "data" / "dataset_manifest.json"
 GATE6_AGGREGATED_PATH = REPO_ROOT / "data" / "gate6_benchmark" / "aggregated_results.json"
 
 ALLOWED_CORS_ORIGINS: tuple[str, ...] = (
-    "https://quantum-hackathon-one.vercel.app/",
-    "https://quantum-hackathon-backend.vercel.app",
     "http://localhost:5173",
     "http://127.0.0.1:5173",
+    "https://quantum-hackathon-one.vercel.app",
+    "https://quantum-hackathon-frontend.vercel.app",
 )
 
 # Resource limits
