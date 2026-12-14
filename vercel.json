@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "app.py": {
+      "includeFiles": "data/**",
+      "excludeFiles": "{frontend/**,docs/**,backend/tests/**,data/qaoa_parameter_evaluations.jsonl,data/gate9_noise/**}"
+    }
+  }
+}
